@@ -1,22 +1,22 @@
-# [NAMA TIM] — Digital Problem Framing Mini Project
+# [Hundred Team] — Digital Problem Framing Mini Project
 
 ## Tim
 
-| yusril yusuf djakiman |2600016053 | Phase Lead untuk Fase |
+| Yusril usuf Djakiman |2600016053 | Phase Lead untuk Fase |
 |---|---|---|
-| [arkyanu aufaa sugara] | [2600016025] | Discover, build |
-| [ahmad al farizi] | [2600016033] | Frame, Test |
-| [najuan mahdy sk] | [2600016050] | Define, Communicate |
-| [fatih parulian R hasibuan] | [2600016009] | Design, Reflect |
+| [Arkyanu Aufaa Sugara] | [2600016025] | Discover, build |
+| [Ahmad Al Farizi] | [2600016033] | Frame, Test |
+| [Najwan Mahdy Syandana Kusmoro] | [2600016050] | Define, Communicate |
+| [Fatih Parulian Romadhon Hasibuan] | [2600016009] | Design, Reflect |
 
 > **Aturan**: Tim memakai **rotating phase lead** — tidak ada peran permanen. Setiap anggota memimpin minimal satu fase. Jadwal fase awal ditetapkan di WS01 dan dapat disesuaikan sepanjang semester.
 
 ## Objek Studi
 
-- **Nama Unit Usaha**: [contoh: Kantin Kampus "Makmur"]
-- **Lokasi**: [contoh: Gedung A, Lantai 1]
-- **Pemilik**: [nama, kontak]
-- **Jenis Usaha**: [contoh: Kantin / Warung / Koperasi]
+- **Nama Unit Usaha**: [Hundred Coffee Shop]
+- **Lokasi**: [Jl. Patih Singoranu No. 99, Kragilan, Tamanan, Kec. Banguntapan, Bantul, D.I. Yogyakarta (±500 meter di belakang Kampus 4 UAD)]
+- **Pemilik/Narahubung**: [Sanggap / +62 822-8114-5011]
+- **Jenis Usaha**: [Coffee Shop / Food & Beverage (F&B)]
 
 ## Driving Question
 
